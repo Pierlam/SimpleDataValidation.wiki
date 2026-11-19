@@ -20,6 +20,6 @@ errMsg = V.True("field", 10==10);
 bool a=true;
 bool b=false;
 errMsg = V.True("field", a==b);
-// errMsg: The value should be true.
+// errMsg: The value must be true.
 
 ```
