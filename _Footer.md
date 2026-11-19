@@ -1,0 +1,1 @@
+SimpleDataValidation library by Pierlam - 2026
