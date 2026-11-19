@@ -2,7 +2,7 @@ Welcome to the SimpleDataValidation wiki!
 
 List of available direct validation functions.
 
--**True**
+# True()
 Check that the value is True.
 
 Format:
