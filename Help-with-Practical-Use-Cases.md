@@ -1,4 +1,3 @@
-# SimpleDataValidation — Help with Practical Use Cases
 
 This document shows practical ways to use **SimpleDataValidation** in a .NET application.
 
