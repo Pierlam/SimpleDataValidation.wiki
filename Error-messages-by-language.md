@@ -23,6 +23,8 @@ The `Build` method currently routes these language codes:
 - `pt-br`
 - `da-dk`
 - `bn-bd`
+- `nl`
+
 
 ## Message templates by language
 
@@ -458,9 +460,7 @@ The `Build` method currently routes these language codes:
 | `BankIban` | {0} একটি বৈধ IBAN হতে হবে |
 | `BankCardNumber` | {0} একটি বৈধ কার্ড নম্বর হতে হবে |
 
-### Dutch table present in source but not routed (`nl`)
-
-The following table exists in the source as `Build_nl()`, but cannot currently be selected through the public language-selection path. It is listed here for completeness.
+### `nl` - Dutch
 
 | ErrorCode | Message template |
 |---|---|
